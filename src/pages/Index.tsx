@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { projects } from "@/data/projects";
 import { usePageMeta } from "@/hooks/use-page-meta";
 
-import portraitMain from "@/assets/portrait-main.webp";
+import portraitMain from "@/assets/portrait-main.jpg";
 import bornXRaisedHero from "@/assets/gallery/gallery-1.jpg";
 import pccCommunityMarketsHero from "@/assets/gallery/gallery-2.jpg";
 import eveHero from "@/assets/projects/eve-hero.png";
